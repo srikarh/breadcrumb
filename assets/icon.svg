@@ -1,0 +1,61 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Background -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#151E2E"/>
+      <stop offset="1" stop-color="#090D16"/>
+    </linearGradient>
+
+    <!-- Upper-right depth highlight -->
+    <radialGradient id="depth" cx="0" cy="0" r="1"
+      gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(840 170) scale(460)">
+      <stop stop-color="#1E3460" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#090D16" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft glow for mid dots -->
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="11" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Strong glow for brightest dot -->
+    <filter id="glowBright" x="-90%" y="-90%" width="280%" height="280%">
+      <feGaussianBlur stdDeviation="26" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="224" fill="url(#depth)"/>
+
+  <!-- Trail path — subtle dashed arc -->
+  <path d="M 155 768 Q 512 368 878 256"
+    stroke="#F59E0B" stroke-width="4.5" fill="none"
+    stroke-opacity="0.18" stroke-dasharray="14 11" stroke-linecap="round"/>
+
+  <!-- Dot 1 — oldest, smallest, faintest -->
+  <circle cx="222" cy="694" r="20" fill="#92400E" opacity="0.50" filter="url(#glow)"/>
+
+  <!-- Dot 2 -->
+  <circle cx="370" cy="558" r="29" fill="#B45309" opacity="0.64" filter="url(#glow)"/>
+
+  <!-- Dot 3 -->
+  <circle cx="516" cy="446" r="40" fill="#D97706" opacity="0.76" filter="url(#glow)"/>
+
+  <!-- Dot 4 -->
+  <circle cx="662" cy="352" r="52" fill="#F59E0B" opacity="0.88" filter="url(#glow)"/>
+
+  <!-- Dot 5 — current moment, brightest -->
+  <circle cx="806" cy="278" r="100" fill="#FDE68A" opacity="0.06"/>
+  <circle cx="806" cy="278" r="78"  fill="#FDE68A" opacity="0.09"/>
+  <circle cx="806" cy="278" r="62"  fill="#FBBF24" filter="url(#glowBright)"/>
+</svg>
