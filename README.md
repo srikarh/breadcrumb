@@ -1,6 +1,5 @@
 <div align="center">
   <br />
-  <img src="assets/icon.png" alt="breadcrumb" width="96" />
   <h1>breadcrumb</h1>
   <p><strong>Your dev context, always remembered.</strong></p>
   <p>
@@ -18,9 +17,9 @@
 
   <br /><br />
 
-  <picture>
-    <img src="assets/demo.png" alt="breadcrumb demo" width="420" />
-  </picture>
+  <img src="assets/screenshot-now.png" alt="Now view" width="300" />
+  <img src="assets/screenshot-sessions.png" alt="Sessions view" width="300" />
+  <img src="assets/screenshot-settings.png" alt="Settings view" width="300" />
 
   <br /><br />
 
@@ -33,33 +32,6 @@
 You've been deep in a complex feature for two hours. A meeting happens. You close your laptop. You come back the next morning and stare at your editor thinking *"...where was I?"*
 
 **breadcrumb** fixes that. It quietly watches your screen in the background, runs a vision model locally on your Mac, and builds a living timeline of your work. Your current focus, which branch you're on, what you were editing — surfaced instantly in your menu bar.
-
----
-
-## Demo
-
-```
-╭──────────────────────────────────────────╮
-│  🔭 breadcrumb                ● Tracking │
-├──────────────────────────────────────────┤
-│                                          │
-│  ◎ NOW                                   │
-│ ┌──────────────────────────────────────┐ │
-│ │ Implementing session synthesis logic │ │
-│ │ Xcode · feature/sessions  📄 Engine  │ │
-│ │ Writing SwiftData session model and  │ │
-│ │ synthesis timer in ObservationEngine │ │
-│ └──────────────────────────────────────┘ │
-│                                          │
-│  ◎ SESSIONS                              │
-│  ● MLX integration work      2h 14m  ›  │
-│  ● SwiftUI menu bar layout      47m  ›  │
-│  ● Initial project setup      1h 3m  ›  │
-│                                          │
-├──────────────────────────────────────────┤
-│  ⏸  📷 Capture                   ⚙  ✕  │
-╰──────────────────────────────────────────╯
-```
 
 ---
 
